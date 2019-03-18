@@ -1,4 +1,4 @@
-第一家园的永久地址为:www.dyjy.info
+第一家园的永久地址为:[www.dyjy.info](www.dyjy.info)
 
 我们还有一些备用地址分别为：www.is999.xyz,www.is999.xyz,www.ok99.info
 
